@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "slug": "your-book",
+  "title": "Your Book: A Subtitle",
+  "author": "Your Name",
+  "author_url": "https://example.org",
+  "rights": "© Your Name. All rights reserved.",
+  "volumes": [
+    {
+      "id": "vol1",
+      "directory": "vol-1",
+      "number": "I",
+      "title": "The First Volume",
+      "files": ["front-01-how-to-read.md", "ch-01-example.md"]
+    }
+  ]
+}

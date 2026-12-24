@@ -1,0 +1,8 @@
+# The people of the book and the form of each name. python3 tools/characters.py explains the commands.
+#
+# - id: anna
+#   book_name: Anna          # the form the prose uses
+#   aliases: [Hannah]        # other forms: the lint rejects them outside a gloss
+#   also: []                 # titles and other names that are fine
+#   gloss: Johanna           # beside the first mention in each chapter; empty if none is needed
+people: []
