@@ -20,11 +20,12 @@ Add this to the volume in the manifest, and write the text in `manuscript/back-c
 
 ## Release an edition
 
-1. Set the next `version` in the manifest through a pull request to `staging`: `1.0.0-rc.1` for a first public draft, `1.0.0` for the first edition.
-2. Open a pull request from `staging` to `main` with the [release checklist](../.github/PULL_REQUEST_TEMPLATE/release.md).
-3. In its checks, choose **Review deployments**, then `book-signoff`, and approve. This is the owner's sign-off. The checklist in a comment is optional, but if you post one it must be complete.
-4. When the checks pass, use **Create a merge commit**. GitHub builds the book again, compares its pages and text with the proof you approved, and publishes the files under **Releases**.
-5. Open a pull request from `main` back to `staging` and merge it with a merge commit.
+1. Before the first release, set `length: unwritten` to `error` in [`rules.yaml`](rules.yaml), so that no empty chapter gets out.
+2. Set the next `version` in the manifest through a pull request to `staging`: `1.0.0-rc.1` for a first public draft, `1.0.0` for the first edition.
+3. Open a pull request from `staging` to `main` with the [release checklist](../.github/PULL_REQUEST_TEMPLATE/release.md).
+4. In its checks, choose **Review deployments**, then `book-signoff`, and approve. This is the owner's sign-off. The checklist in a comment is optional, but if you post one it must be complete.
+5. When the checks pass, use **Create a merge commit**. GitHub builds the book again, compares its pages and text with the proof you approved, and publishes the files under **Releases**.
+6. Open a pull request from `main` back to `staging` and merge it with a merge commit.
 
 If publishing fails, rerun the failed jobs of the same run.
 

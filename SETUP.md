@@ -25,7 +25,18 @@ git push -u origin staging
 | `README.md` | Write one about your book |
 | `SETUP.md` | Delete it once you have finished |
 
-Then start with [the idea](editorial/plans/idea.md). The two files in `manuscript/vol-1/` are examples: replace them and list your own in `edition.json`.
+**If the book already exists as notes or chapters**, copy them in before you go on, and keep a copy of the originals until the lint and the build pass:
+
+| You have | It goes in |
+|---|---|
+| Chapters, written or only planned | `manuscript/vol-N/`, listed in `edition.json`. Each starts with the two heading lines in the [conventions](editorial/plans/registry/markdown-conventions.md). A file with only its headings gets a warning, not an error |
+| Conversations with an AI tool | `research/investigations/results/`, unedited |
+| A style guide | `editorial/VOICE-GUIDE.md`. Keep the sections on Notes and citations |
+| Reading lists and facts to check | `research/`. Only checked facts go in `research/registry/facts.md` |
+| Notes on the cast, the story or the setting | `materials/` |
+| Open questions and decisions | the [planning board](editorial/plans/README.md) |
+
+Then correct the links between them. If there are no notes yet, start with [the idea](editorial/plans/idea.md). The two files in `manuscript/vol-1/` are examples: replace them and list your own in `edition.json`.
 
 ## 3. Prepare your computer
 

@@ -33,7 +33,7 @@ make test
 | [`manuscript/`](manuscript/) | The book: chapters, `edition.json`, the bibliography, the images. It starts with two example files |
 | [`editorial/`](editorial/) | The [voice guide](editorial/VOICE-GUIDE.md), the [lint rules](editorial/rules.yaml), the [planning board](editorial/plans/README.md), [publishing](editorial/PUBLISHING.md) |
 | [`research/`](research/) | Source texts, checked facts and names, raw AI research and [its rules](research/investigations/README.md) |
-| [`materials/`](materials/) | What the maps, timelines, diagrams and illustrations are made from |
+| [`materials/`](materials/README.md) | What the maps, timelines, diagrams and illustrations are made from; notes on the cast and the story |
 | [`tools/`](tools/) | The engine. Your own checks and scripts go in [`tools/local/`](tools/local/README.md) |
 | [`tests/`](tests/) | Tests of the engine, on a tiny sample book |
 

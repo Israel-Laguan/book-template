@@ -55,6 +55,7 @@ length:        # words, [least, most]
   narrative: [200, 5000]
   essay: [200, 5000]
   frontback: [0, 1500]
+  unwritten: warning     # a chapter that is only its headings; make it `error` before the first release
 sentence_words: 25   # average; a warning
 
 # Working notes that must not reach the reader; searched in the whole file, Notes included.

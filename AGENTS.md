@@ -9,7 +9,7 @@ Read this first. It says how the work is done, what counts as true, and when a p
 | [`manuscript/`](manuscript/) | The book: chapters, `edition.json` (volumes and reading order), `bibliography.bib`, `assets/` |
 | [`editorial/`](editorial/) | [Voice guide](editorial/VOICE-GUIDE.md), [`rules.yaml`](editorial/rules.yaml) (word lists and limits), [planning board](editorial/plans/README.md) |
 | [`research/`](research/) | Source texts (`refs/`), checked facts and names (`registry/`), raw AI research (`investigations/results/`) |
-| [`materials/`](materials/) | Sources for maps, figures and illustrations |
+| [`materials/`](materials/README.md) | Sources for maps, figures and illustrations; notes on the cast and the story, if the book has one |
 | [`tools/`](tools/) | The engine, the same in every book made from this template |
 | [`tools/local/`](tools/local/) | This book's own checks and scripts |
 | [`tests/`](tests/) | Engine tests on a tiny [sample book](tests/sample-book/); this book's tests go in `tests/local/` |

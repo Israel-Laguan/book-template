@@ -6,6 +6,7 @@ The build turns every chapter into LaTeX, EPUB, HTML and text with no hand work.
 |---|---|---|
 | Chapter head | `# Chapter I-2`, then `## Title`. A long title can add `{short="Short title"}` for the running head | "Chapter I-2" over the title |
 | Front or back matter | `# Front Matter I-1` or `# Back Matter I-1`, then `## Title` | the title only |
+| Section heading | `### Title` inside a chapter | a small bold heading; it isn't in the contents |
 | Epigraph | `> *“quotation”*` and, on the next line of the same quote, `> — credit` | a small block, credit on its own line |
 | Tag line | a paragraph that is only `**[V]**` (any word; the allowed ones are in `rules.yaml`) | small capitals under the title |
 | Structural rules | `---` under the title block, and `---` directly before `## Notes` | nothing |
